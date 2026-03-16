@@ -1,0 +1,16 @@
+# For LOCAL DEVELOPMENT and the INFERENCE SERVER (inference.py) only.
+# Do NOT send this file to the SageMaker training container — the XGBoost 1.7-1
+# container ships its own pinned scipy/numpy/sklearn and pip-installing newer
+# versions breaks its compiled binary extensions (ABI incompatibility).
+# trigger_training_job.py omits source_dir for this reason.
+setuptools>=69.0.0
+xgboost==2.0.3
+scikit-learn==1.3.2
+joblib==1.3.2
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.6.4
+boto3==1.34.69
+sagemaker==2.214.3
+numpy==1.26.4
+pandas==2.2.1

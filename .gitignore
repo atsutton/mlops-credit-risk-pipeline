@@ -1,0 +1,23 @@
+# Training data — too large for git (~4 GB uncompressed)
+# Download from Kaggle and place here: data/accepted_2007_to_2018Q4.csv
+# standup.sh will upload it to S3 automatically.
+data/*.csv
+
+# Python virtual environment
+model/.dev/
+__pycache__/
+*.pyc
+*.pyo
+
+# Terraform local state and provider cache
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/crash.log
+
+# Script logs
+standup.log
+teardown.log
+
+# macOS
+.DS_Store
